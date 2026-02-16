@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* ================= THEME VARIABLES ================= */
+@theme {
+  --color-primary: #FF7EB3;
+  --color-primary-purple: #7B61FF;
+
+  --color-bg-main: #000000;
+  --color-text-main: #FFFFFF;
+  --color-text-dim: rgba(255, 255, 255, 0.4);
+  --color-text-secondary: rgba(255, 255, 255, 0.5);
+  --color-surface: #111111;
+  --color-surface-hover: #1A1A1A;
+  --color-border-main: rgba(255, 255, 255, 0.08);
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+  --color-overlay: rgba(255, 255, 255, 0.1);
+  --color-overlay-strong: rgba(255, 255, 255, 0.2);
+  --color-card-bg: #111111;
+  --color-glow: rgba(255, 255, 255, 0.05);
+
+  --background-image-gradient-primary: linear-gradient(90deg, #FF7EB3 0%, #7B61FF 100%);
+  --background-image-gradient-mesh: radial-gradient(circle at 50% 50%, rgba(123, 97, 255, 0.15), transparent);
+
+  --shadow-premium: 0 0 30px rgba(123, 97, 255, 0.1);
+}
+
+/* ================= LIGHT MODE ================= */
+.light {
+  --color-bg-main: #FFFFFF;
+  --color-text-main: #0F172A;
+  --color-text-dim: #64748B;
+  --color-text-secondary: #475569;
+  --color-surface: #F8FAFC;
+  --color-surface-hover: #F1F5F9;
+  --color-border-main: #E2E8F0;
+  --color-border-subtle: #F1F5F9;
+  --color-overlay: rgba(0, 0, 0, 0.05);
+  --color-overlay-strong: rgba(0, 0, 0, 0.1);
+  --color-card-bg: #FFFFFF;
+  --color-glow: rgba(0, 0, 0, 0.03);
+}
+
+/* ================= BASE STYLES ================= */
+@layer base {
+  body {
+    background-color: var(--color-bg-main);
+    color: var(--color-text-main);
+    @apply font-sans antialiased transition-colors duration-300;
+  }
+}
+
+/* ================= COMPONENTS ================= */
+@layer components {
+
+  /* Primary Button */
+  .btn-primary {
+    @apply px-6 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105 active:scale-95 text-white;
+
+    background-image: var(--background-image-gradient-primary);
+  }
+
+  /* Glass Navbar */
+  .glass-nav {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-border-main);
+
+    @apply sticky top-0 z-50;
+  }
+
+  /* Premium Card */
+  .card-premium {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-main);
+
+    @apply rounded-2xl p-6 transition-all duration-300;
+
+    &:hover {
+      box-shadow: 0 0 30px rgba(123, 97, 255, 0.1);
+    }
+  }
+
+  /* Theme-aware Card (replaces hardcoded dark card) */
+  .card-dark {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-main);
+
+    @apply rounded-2xl p-6 transition-all duration-300;
+
+    &:hover {
+      box-shadow: 0 0 30px rgba(123, 97, 255, 0.1);
+    }
+  }
+}
+
+/* ================= CUSTOM SCROLLBAR ================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid var(--color-bg-main);
+  @apply bg-gray-500/30 rounded-full hover:bg-gray-500;
+}
