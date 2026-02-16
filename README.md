@@ -2,6 +2,9 @@
 
 A modern, high-performance web platform built with React, Vite, and Tailwind CSS. This project serves as a sophisticated landing page and dashboard application featuring a sleek dark-themed design and robust user management.
 
+**Live Demo**: [https://banao-tech-cr6a.onrender.com/](https://banao-tech-cr6a.onrender.com/)
+
+
 ## 🚀 Setup Instructions
 
 Follow these steps to get the project running locally:
@@ -36,11 +39,11 @@ Follow these steps to get the project running locally:
 
 | Landing Page | Admin Dashboard |
 | :---: | :---: |
-| ![Landing Page Preview](https://via.placeholder.com/400x250?text=Landing+Page) | ![Dashboard Preview](https://via.placeholder.com/400x250?text=Admin+Dashboard) |
+| ![Landing Page Preview](./screenshots/Landing.png) | ![Dashboard Preview](./screenshots/Admin_Dashboard.png) |
 
 | User Management | Settings Page |
 | :---: | :---: |
-| ![User List](https://via.placeholder.com/400x250?text=User+Management) | ![Settings](https://via.placeholder.com/400x250?text=User+Settings) |
+| ![User List](./screenshots/User_Management.png) | ![Settings](./screenshots/Settings.png) |
 
 ## 🛠 Decisions & Tradeoffs
 
